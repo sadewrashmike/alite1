@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alite</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="alite-sidebar" id="aliteSidebar">
+        <div class="sidebar-top">
+            <div class="sidebar-header">
+                <button class="icon-css icon-hamburger sidebar-toggle-btn" id="sidebarCloseBtn"></button>
+                <span class="brand-name">Alite</span>
+            </div>
+            <button class="sidebar-item new-chat-btn">
+                <span class="icon-css icon-plus"></span>
+                <span>New chat</span>
+            </button>
+        </div>
+
+        <div class="sidebar-menu-wrapper">
+            <div class="menu-group">
+                <button class="sidebar-item">
+                    <span class="icon-css icon-library"></span>
+                    <span>Library</span>
+                </button>
+                <button class="sidebar-item">
+                    <span class="icon-css icon-task"></span>
+                    <span>Task</span>
+                </button>
+            </div>
+            
+            <hr class="sidebar-divider">
+
+            <div class="menu-group">
+                <button class="sidebar-item">
+                    <span class="icon-css icon-packs"></span>
+                    <span>Packs</span>
+                </button>
+            </div>
+
+            <hr class="sidebar-divider">
+
+            <div class="menu-group">
+                <button class="sidebar-item">
+                    <span class="icon-css icon-projects"></span>
+                    <span>Projects</span>
+                </button>
+                <button class="sidebar-item">
+                    <span class="icon-css icon-creator"></span>
+                    <span>Alite Creator</span>
+                </button>
+                <button class="sidebar-item">
+                    <span class="icon-css icon-discover"></span>
+                    <span>Discover</span>
+                </button>
+                <button class="sidebar-item">
+                    <span class="icon-css icon-lab"></span>
+                    <span>Lab</span>
+                </button>
+            </div>
+
+            <hr class="sidebar-divider">
+
+            <div class="sidebar-history-section">
+                <div class="history-title">Chat History</div>
+                <div class="history-list">
+                    <div class="history-item">Arlite AI Pro Development - Sidebar Updates</div>
+                    <div class="history-item">Socratic Method Discussion</div>
+                    <div class="history-item">Creative writing ideas for Crews</div>
+                    <div class="history-item">React Component structure in Alite</div>
+                    <div class="history-item">Deep learning models for Arlite Lab</div>
+                    <div class="history-item">Packs for productivity - Research</div>
+                </div>
+            </div>
+        </div>
+
+        <hr class="sidebar-divider">
+
+        <div class="sidebar-account">
+            <div class="user-avatar"></div>
+            <div class="user-info">
+                <div class="user-name">Sadevw</div>
+                <div class="user-role">Leader</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="main-content" id="mainContent">
+        <button class="icon-css icon-hamburger main-toggle-btn" id="sidebarOpenBtn"></button>
+        
+        <div class="alite-wrapper">
+            <div class="alite-title">I'm alite. Do you need any help from me today?</div>
+
+            <div class="chat-container" id="chatContainer">
+    </div>
+
+            <div class="alite-input-container">
+                <textarea id="messageInput" placeholder="Ask Alite" rows="1" autocomplete="off"></textarea>
+                
+                <div class="input-controls">
+                    <div class="left-action-buttons">
+                        <button id="addFilesBtn" class="action-btn-css" title="Add Files">
+                            <span class="plus-icon"></span>
+                        </button>
+                        <button id="speedBtn" class="action-btn-text" title="Speed">Speed</button>
+                        <button id="toolsBtn" class="action-btn-text" title="Tools">Tools</button>
+                    </div>
+                    
+                    <div class="right-action-button">
+                        <button id="actionBtn" class="mic-mode">
+                            <span class="btn-icon"></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

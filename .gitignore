@@ -1,0 +1,12 @@
+# Arlite AI Pro Secrets Configuration
+config.json
+.env
+
+# IDE / System files
+.vscode/
+Thumbs.db
+desktop.ini
+
+# Node modules (If using npm in future)
+node_modules/
+npm-debug.log
